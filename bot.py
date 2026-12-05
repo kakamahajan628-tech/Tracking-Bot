@@ -487,7 +487,7 @@ def run_bot_loop():
                                        f"⚠️ *Bot hit an internal error and recovered:* `{e}`")
             except Exception:
                 pass
-            time.sleep(5)
+            time.sleep(7)
 
 if __name__ == "__main__":
     server_thread = Thread(target=run_web_server)
