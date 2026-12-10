@@ -1,6 +1,6 @@
-ccxt==4.2.82
-pandas==2.2.1
-numpy==1.26.4
+ccxt>=4.4.0
+pandas>=2.2.1
+numpy>=1.26.4,<2.0.0
 ta==0.11.0
-flask==3.0.2
-scipy==1.12.0
+flask>=3.0.2
+requests>=2.31.0
